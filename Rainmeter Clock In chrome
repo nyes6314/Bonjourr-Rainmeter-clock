@@ -1,0 +1,78 @@
+@import url('https://googleapis.com');
+
+@font-face {
+    font-family: 'Anurati';
+    src: url('data:font/woff2;charset=utf-8;base64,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') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+*:has(> #digital),
+*:has(> .digital) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 18px !important;
+    transform: translateY(-14vh) !important;
+}
+
+#date, .clock-date, *:has(> #digital) > #date {
+    order: 1 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: baseline !important;
+    column-gap: 0.45em !important;
+    row-gap: 14px !important;
+    font-family: 'Quicksand', sans-serif !important;
+    text-transform: uppercase !important;
+    font-weight: 500 !important;
+    font-size: 1.15em !important;
+    letter-spacing: 0.12em !important;
+}
+
+#date > *:first-child,
+.clock-date > *:first-child {
+    flex-basis: 100% !important;
+    text-align: center !important;
+    font-family: 'Anurati', sans-serif !important;
+    font-size: 3.4em !important;
+    font-weight: normal !important;
+    letter-spacing: 0.35em !important;
+    margin-right: -0.35em !important;
+    line-height: 1.1 !important;
+}
+
+#date > *:not(:first-child),
+.clock-date > *:not(:first-child) {
+    display: inline-block !important;
+    font-family: 'Quicksand', sans-serif !important;
+    font-size: 1em !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.12em !important;
+}
+
+#digital, #digital *,
+.digital, .digital *,
+*:has(> #digital) > *:has(.digital-hh),
+*:has(> #digital) > *:has(.digital-hh) * {
+    order: 2 !important;
+    font-family: 'Quicksand', sans-serif !important;
+    font-size: 1.15em !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.1em !important;
+    line-height: 1.2 !important;
+}
+
+#digital *, .digital * {
+    font-size: 1em !important;
+}
+
+#digital::before, .digital::before {
+    content: "- ";
+}
+
+#digital::after, .digital::after {
+    content: " -";
+}
